@@ -12,7 +12,7 @@ and write a correctly formatted submission. It is a working example, not a recom
 design: how you predict is entirely up to you.
 
 - **Data:** [oxford-llms/ai-respondents-challenge](https://huggingface.co/datasets/oxford-llms/ai-respondents-challenge) on Hugging Face
-- **Rules & submission format:** https://llmsforsocialscience.net/research/challenge-rules/
-- **Leaderboard:** https://llmsforsocialscience.net/research/challenge/
+- **Rules & submission format:** https://llmsforsocialscience.net/research/challenge/#rules
+- **Leaderboard:** https://llmsforsocialscience.net/research/challenge/#leaderboard
 
 You'll need a Nebius API key (teams get one from the organizers at the school).
